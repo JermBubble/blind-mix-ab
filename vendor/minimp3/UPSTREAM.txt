@@ -1,0 +1,3 @@
+https://github.com/lieff/minimp3
+Commit: a86cb039a949337a271c7a342a73b3392628a882
+Downloaded for Audio Export Checker 1.2
