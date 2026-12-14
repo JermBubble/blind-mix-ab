@@ -1,0 +1,6 @@
+Project: https://github.com/jiixyj/libebur128
+Version: v1.2.6
+License: MIT; see COPYING
+Unmodified upstream source:
+  ebur128.c SHA-256 c2fc562f1088cacab4d21250b6e04996ef36c7694ea901e08cc4d64eb542b78d
+  ebur128.h SHA-256 a988fa03828bcdd6258e6c52300d709a58727272a9ce6cd3fbf351f090517111
